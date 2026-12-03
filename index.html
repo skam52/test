@@ -1,46 +1,60 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ru">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>SITE</title>
-    <link rel="stylesheet" href="css/style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Мой первый сайт</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
-<body>
-   <div class="conteiner" id="header">
-    <ul> 
-            <li><a href="main.html">Галлерея</a></li>
-            <li><a href="main.html">О нас</a></li>
-            <li><a href="main.html">Контакты</a></li>
-       </ul >    
-       <nav id="menu1">
-            <ul>
-                <li><a href="#m1">MENU</a></li>
-                <li><a href="#m2">MENU</a></li>
-                <li><a href="#m3">MENU</a>
-                    <ul>
-                        <li><a href="#m3_1">Menu</a></li>
-                        <li><a href="#m3_2">Menu</a></li>
-                        <li><a href="#m3_3">Menu</a></li>
-                        <li><a href="#m3_4">Menu</a></li>
-                        <li><a href="#m3_5">Menu</a></li>
-                    </ul>
-                </li>
-                <li><a href="#m4">MENU</a></li>
-                <li><a href="#m5">MENU</a></li>
-            </ul>
-        </nav>      
-   </div>
-   <div class="conteiner" id="content"></div>
-   <div class="conteiner" id="side-bar"></div>
-   <div class="conteiner" id="footer"></div>
-   <div class="card">
+<body data-page-title="Это мой первый сайт" data-theme="dark">
 
-    <button id="theme-toggle">Светлая тема</button>
+<header class="header">
+  <a href="index.html"><img src="logo.png" alt="Логотип" class="logo"></a>
+  <ul class="menu">
+    <li><a href="index.html" class="active">Главная</a></li>
+    <li><a href="gallery.html" class="">Галерея</a></li>
+    <li><a href="contacts.html" class="">Контакты</a></li>
+  </ul>
+  <button class="theme-btn" id="theme-toggle">🌙</button>
+</header>
+
+<section class="hero">
+  <h1><span id="typing"></span><span class="cursor"></span></h1>
+  <p class="subtitle">Нажми на кнопку темы — фон плавно поменяется ✨</p>
+  <a href="gallery.html" class="btn">Смотреть галерею</a>
+</section>
+
+<section class="section reveal">
+  <h2 class="gradient-text">Галерея</h2>
+  <div class="grid">
+    <div class="card"><div class="card-inner">
+      <div class="card-icon">🎮</div><h3>Игры</h3><p>Мой любимый жанр и скриншоты.</p>
+    </div></div>
+    <div class="card"><div class="card-inner">
+      <div class="card-icon">🖼️</div><h3>Арт</h3><p>Картинки, которые мне нравятся.</p>
+    </div></div>
+    <div class="card"><div class="card-inner">
+      <div class="card-icon">💻</div><h3>Код</h3><p>Проекты, которые я делаю.</p>
+    </div></div>
   </div>
-<script src="script.js">
-    
-</script>
+</section>
 
+<section class="section reveal" id="about">
+  <h2 class="gradient-text">О нас</h2>
+  <p>Привет! Это мой первый сайт. Я учусь делать страницы на HTML, CSS и JavaScript.</p>
+  <p>Здесь я собираю всё интересное, что нахожу.</p>
+</section>
+
+<section class="section reveal" id="contacts">
+  <h2 class="gradient-text">Контакты</h2>
+  <p>Хочешь связаться? Открой <a class="link" href="contacts.html">страницу контактов</a> — там форма и соцсети.</p>
+</section>
+
+<button class="to-top" id="to-top">↑</button>
+
+<footer class="footer">© 2026 Мой первый сайт</footer>
+<script src="script.js"></script>
 </body>
 </html>
