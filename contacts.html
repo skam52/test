@@ -3,69 +3,84 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Контакты</title>
+  <title>Контакты — Мой первый сайт</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;600;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
-<body data-page-title="Свяжись со мной!" data-theme="dark">
+<body data-page-title="Мои контакты">
 
-<header class="header">
-  <a href="index.html"><img src="logo.png" alt="Логотип" class="logo"></a>
-  <ul class="menu">
-    <li><a href="index.html" class="">Главная</a></li>
-    <li><a href="gallery.html" class="">Галерея</a></li>
-    <li><a href="contacts.html" class="active">Контакты</a></li>
-  </ul>
-  <button class="theme-btn" id="theme-toggle">🌙</button>
-</header>
+  <!-- HEADER -->
+  <header class="header">
+    <img class="logo" src="images/logo.png" alt="Логотип сайта">
+    <ul class="menu">
+      <li><a href="index.html">Главная</a></li>
+      <li><a href="gallery.html">Галерея</a></li>
+      <li><a href="contacts.html">Контакты</a></li>
+    </ul>
+    <button class="theme-btn" id="theme-toggle" aria-label="Переключить тему">🌙</button>
+  </header>
 
-<section class="hero">
-  <h1><span id="typing"></span><span class="cursor"></span></h1>
-  <p class="subtitle">Я всегда рад новым знакомствам и интересным предложениям</p>
-  
-</section>
+  <!-- HERO -->
+  <section class="hero hero-small">
+    <h1><span id="typing"></span><span class="cursor"></span></h1>
+    <p class="subtitle">Я всегда рад новым знакомствам и интересным предложениям</p>
+  </section>
 
-<section class="section reveal">
-  <h2 class="gradient-text">Форма обратной связи</h2>
-  <div class="form-card">
-    <form id="contact-form">
-      <input type="text" placeholder="Твоё имя" required>
-      <input type="email" placeholder="Email" required>
-      <textarea rows="5" placeholder="Сообщение" required></textarea>
-      <button type="submit" class="btn">Отправить сообщение</button>
-      <p class="form-msg" id="form-msg">Спасибо! Сообщение «отправлено» (это демо — письма никуда не уходят).</p>
+  <!-- ФОРМА -->
+  <section class="section reveal">
+    <h2>Форма обратной связи</h2>
+    <form id="contact-form" class="contact-form">
+      <input type="text" name="name" placeholder="Твоё имя" required>
+      <input type="email" name="email" placeholder="Твой e-mail" required>
+      <textarea name="message" rows="5" placeholder="Сообщение" required></textarea>
+      <button class="btn" type="submit">Отправить сообщение</button>
+      <p id="form-msg">Спасибо! Сообщение «отправлено» (это демо — письма никуда не уходят).</p>
     </form>
-  </div>
-</section>
+  </section>
 
-<section class="section reveal">
-  <h2 class="gradient-text">Как связаться</h2>
-  <div class="grid">
-    <div class="card"><div class="card-inner">
-      <div class="card-icon">✉️</div><h3>Почта</h3><p><a class="link" href="mailto:example@mail.ru">example@mail.ru</a>. Отвечаю в течение дня.</p>
-    </div></div>
-    <div class="card"><div class="card-inner">
-      <div class="card-icon">💬</div><h3>Мессенджеры</h3><p>Тут будет ссылка на Telegram или VK. Пока заглушка 🙂</p>
-    </div></div>
-    <div class="card"><div class="card-inner">
-      <div class="card-icon">⏰</div><h3>Время ответа</h3><p>Обычно вечером, по будням — быстрее всего.</p>
-    </div></div>
-  </div>
-</section>
+  <!-- КАК СВЯЗАТЬСЯ -->
+  <section class="section reveal">
+    <h2>Как связаться</h2>
+    <div class="grid">
+      <div class="card">
+        <div class="card-inner">
+          <div class="card-icon">✉️</div>
+          <h3>Почта</h3>
+          <p>example@mail.ru. Отвечаю в течение дня.</p>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-inner">
+          <div class="card-icon">💬</div>
+          <h3>Мессенджеры</h3>
+          <p>Тут будет ссылка на Telegram или VK. Пока заглушка 🙂</p>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-inner">
+          <div class="card-icon">⏰</div>
+          <h3>Время ответа</h3>
+          <p>Обычно вечером, по будням — быстрее всего.</p>
+        </div>
+      </div>
+    </div>
+  </section>
 
-<section class="section reveal">
-  <h2 class="gradient-text">Социальные сети</h2>
-  <div class="social-icons">
-    <a href="#" class="social-icon">✈️</a>
-    <a href="#" class="social-icon">🅥</a>
-    <a href="#" class="social-icon">▶️</a>
-  </div>
-</section>
+  <!-- СОЦСЕТИ -->
+  <section class="section reveal">
+    <h2>Социальные сети</h2>
+    <div class="socials">
+      <a class="social-btn" href="#" aria-label="Telegram">✈️</a>
+      <a class="social-btn" href="#" aria-label="VK">🅥</a>
+      <a class="social-btn" href="#" aria-label="YouTube">▶️</a>
+    </div>
+  </section>
 
-<button class="to-top" id="to-top">↑</button>
+  <button id="to-top" aria-label="Наверх">↑</button>
 
-<footer class="footer">© 2026 Мой первый сайт</footer>
-<script src="script.js"></script>
+  <!-- FOOTER -->
+  <footer class="footer">© 2026 Мой первый сайт</footer>
 </body>
 </html>

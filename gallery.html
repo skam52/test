@@ -3,59 +3,84 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Галерея</title>
+  <title>Галерея — Мой первый сайт</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;600;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
-<body data-page-title="Галерея моего сайта" data-theme="dark">
+<body data-page-title="Моя галерея">
 
-<header class="header">
-  <a href="index.html"><img src="logo.png" alt="Логотип" class="logo"></a>
-  <ul class="menu">
-    <li><a href="index.html" class="">Главная</a></li>
-    <li><a href="gallery.html" class="active">Галерея</a></li>
-    <li><a href="contacts.html" class="">Контакты</a></li>
-  </ul>
-  <button class="theme-btn" id="theme-toggle">🌙</button>
-</header>
+  <!-- HEADER -->
+  <header class="header">
+    <img class="logo" src="images/logo.png" alt="Логотип сайта">
+    <ul class="menu">
+      <li><a href="index.html">Главная</a></li>
+      <li><a href="gallery.html">Галерея</a></li>
+      <li><a href="contacts.html">Контакты</a></li>
+    </ul>
+    <button class="theme-btn" id="theme-toggle" aria-label="Переключить тему">🌙</button>
+  </header>
 
-<section class="hero">
-  <h1><span id="typing"></span><span class="cursor"></span></h1>
-  <p class="subtitle">Здесь будут мои скриншоты, арты и проекты</p>
-  <a href="index.html" class="btn">← На главную</a>
-</section>
+  <!-- HERO -->
+  <section class="hero hero-small">
+    <h1><span id="typing"></span><span class="cursor"></span></h1>
+    <p class="subtitle">Здесь будут мои скриншоты, арты и проекты</p>
+    <a class="btn" href="index.html">← На главную</a>
+  </section>
 
-<section class="section reveal">
-  <h2 class="gradient-text">Игры 🎮</h2>
-  <div class="grid">
-    <div class="card"><div class="card-inner">
-      <div class="card-icon">🗺️</div><h3>Скриншот 1</h3><p>Вместо этого текста вставь свою картинку.</p>
-    </div></div>
-    <div class="card"><div class="card-inner">
-      <div class="card-icon">⚔️</div><h3>Скриншот 2</h3><p>Вместо этого текста вставь свою картинку.</p>
-    </div></div>
-    <div class="card"><div class="card-inner">
-      <div class="card-icon">🏙️</div><h3>Скриншот 3</h3><p>Вместо этого текста вставь свою картинку.</p>
-    </div></div>
-  </div>
-</section>
+  <!-- ИГРЫ -->
+  <section id="games" class="section reveal">
+    <h2>Игры 🎮</h2>
+    <div class="grid">
+      <div class="card screenshot" data-caption="Мой аватар">
+        <div class="card-inner">
+          <img src="images/roblox-avatar.jpg" alt="Аватар в чёрной броне" loading="lazy">
+          <h3>Мой аватар</h3>
+          <p>Чёрная броня и фиолетовые глаза 👁️</p>
+        </div>
+      </div>
+      <div class="card screenshot" data-caption="Гараж на белой карте">
+        <div class="card-inner">
+          <img src="images/roblox-garage.jpg" alt="Машины на белой карте" loading="lazy">
+          <h3>Гараж</h3>
+          <p>Skyline и ламба 🚗</p>
+        </div>
+      </div>
+      <div class="card screenshot" data-caption="Хайвей, линия 104">
+        <div class="card-inner">
+          <img src="images/roblox-highway.jpg" alt="Езда по хайвею" loading="lazy">
+          <h3>Хайвей</h3>
+          <p>Рекорд — линия 104 🛣️</p>
+        </div>
+      </div>
+    </div>
+  </section>
 
-<section class="section reveal">
-  <h2 class="gradient-text">Арт 🖼️</h2>
-  <div class="grid">
-    <div class="card"><div class="card-inner">
-      <div class="card-icon">🎨</div><h3>Арт 1</h3><p>Вместо этого текста вставь свою картинку.</p>
-    </div></div>
-    <div class="card"><div class="card-inner">
-      <div class="card-icon">🌟</div><h3>Арт 2</h3><p>Вместо этого текста вставь свою картинку.</p>
-    </div></div>
-  </div>
-</section>
+  <!-- АРТ -->
+  <section id="art" class="section reveal">
+    <h2>Арт 🖼️</h2>
+    <div class="grid">
+      <div class="card placeholder">
+        <div class="card-inner">
+          <div class="card-icon">🎨</div>
+          <h3>Арт 1</h3>
+          <p>Вместо этого текста вставь свою картинку.</p>
+        </div>
+      </div>
+      <div class="card placeholder">
+        <div class="card-inner">
+          <div class="card-icon">🌟</div>
+          <h3>Арт 2</h3>
+          <p>Вместо этого текста вставь свою картинку.</p>
+        </div>
+      </div>
+    </div>
+  </section>
 
-<button class="to-top" id="to-top">↑</button>
+  <button id="to-top" aria-label="Наверх">↑</button>
 
-<footer class="footer">© 2026 Мой первый сайт</footer>
-<script src="script.js"></script>
+  <!-- FOOTER -->
+  <footer class="footer">© 2026 Мой первый сайт</footer>
 </body>
 </html>

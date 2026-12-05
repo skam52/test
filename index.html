@@ -7,54 +7,120 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;600;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
-<body data-page-title="Это мой первый сайт" data-theme="dark">
+<body data-page-title="Привет! Я делаю сайты и играю в Roblox">
 
-<header class="header">
-  <a href="index.html"><img src="logo.png" alt="Логотип" class="logo"></a>
-  <ul class="menu">
-    <li><a href="index.html" class="active">Главная</a></li>
-    <li><a href="gallery.html" class="">Галерея</a></li>
-    <li><a href="contacts.html" class="">Контакты</a></li>
-  </ul>
-  <button class="theme-btn" id="theme-toggle">🌙</button>
-</header>
+  <!-- HEADER -->
+  <header class="header">
+    <img class="logo" src="images/logo.png" alt="Логотип сайта">
+    <ul class="menu">
+      <li><a href="index.html">Главная</a></li>
+      <li><a href="gallery.html">Галерея</a></li>
+      <li><a href="contacts.html">Контакты</a></li>
+    </ul>
+    <button class="theme-btn" id="theme-toggle" aria-label="Переключить тему">🌙</button>
+  </header>
 
-<section class="hero">
-  <h1><span id="typing"></span><span class="cursor"></span></h1>
-  <p class="subtitle">Нажми на кнопку темы — фон плавно поменяется ✨</p>
-  <a href="gallery.html" class="btn">Смотреть галерею</a>
-</section>
+  <!-- HERO -->
+  <section class="hero">
+    <h1><span id="typing"></span><span class="cursor"></span></h1>
+    <p class="subtitle">Нажми на кнопку темы — фон плавно поменяется ✨</p>
+    <a class="btn" href="gallery.html">Смотреть галерею</a>
+  </section>
 
-<section class="section reveal">
-  <h2 class="gradient-text">Галерея</h2>
-  <div class="grid">
-    <div class="card"><div class="card-inner">
-      <div class="card-icon">🎮</div><h3>Игры</h3><p>Мой любимый жанр и скриншоты.</p>
-    </div></div>
-    <div class="card"><div class="card-inner">
-      <div class="card-icon">🖼️</div><h3>Арт</h3><p>Картинки, которые мне нравятся.</p>
-    </div></div>
-    <div class="card"><div class="card-inner">
-      <div class="card-icon">💻</div><h3>Код</h3><p>Проекты, которые я делаю.</p>
-    </div></div>
-  </div>
-</section>
+  <!-- ГАЛЕРЕЯ: ТРИ КАРТОЧКИ -->
+  <section class="section reveal">
+    <h2>Галерея</h2>
+    <div class="grid">
+      <a class="card card-link" href="gallery.html#games">
+        <div class="card-inner">
+          <div class="card-icon">🎮</div>
+          <h3>Игры</h3>
+          <p>Мой любимый жанр и скриншоты.</p>
+        </div>
+      </a>
+      <a class="card card-link" href="gallery.html#art">
+        <div class="card-inner">
+          <div class="card-icon">🖼️</div>
+          <h3>Арт</h3>
+          <p>Картинки, которые мне нравятся.</p>
+        </div>
+      </a>
+      <a class="card card-link" href="contacts.html">
+        <div class="card-inner">
+          <div class="card-icon">💻</div>
+          <h3>Код</h3>
+          <p>Проекты, которые я делаю.</p>
+        </div>
+      </a>
+    </div>
+  </section>
 
-<section class="section reveal" id="about">
-  <h2 class="gradient-text">О нас</h2>
-  <p>Привет! Это мой первый сайт. Я учусь делать страницы на HTML, CSS и JavaScript.</p>
-  <p>Здесь я собираю всё интересное, что нахожу.</p>
-</section>
+  <!-- ПРО ROBLOX -->
+  <section id="roblox" class="section reveal">
+    <h2>Про <span class="gradient-text">Roblox</span> 🎮</h2>
+    <p class="about-text">
+      Больше всего я играю в Roblox. Мой персонаж — в чёрной броне
+      с фиолетовыми глазами и крыльями. Люблю карты с машинами:
+      гоняю на Skyline и собираю гараж. На хайвее мой рекорд — линия 104 🛣️
+    </p>
+    <div class="grid">
+      <div class="card screenshot" data-caption="Мой аватар">
+        <div class="card-inner">
+          <img src="images/roblox-avatar.jpg" alt="Аватар в чёрной броне с фиолетовыми глазами" loading="lazy">
+          <h3>Мой аватар</h3>
+          <p>Чёрная броня, крылья и фиолетовое свечение 👁️</p>
+        </div>
+      </div>
+      <div class="card screenshot" data-caption="Гараж на белой карте">
+        <div class="card-inner">
+          <img src="images/roblox-garage.jpg" alt="Машины в гараже на белой карте" loading="lazy">
+          <h3>Гараж</h3>
+          <p>Skyline и ламба — коллекция растёт 🚗</p>
+        </div>
+      </div>
+      <div class="card screenshot" data-caption="Хайвей, линия 104">
+        <div class="card-inner">
+          <img src="images/roblox-highway.jpg" alt="Езда по хайвею" loading="lazy">
+          <h3>Хайвей</h3>
+          <p>Мой рекорд — линия 104 🛣️</p>
+        </div>
+      </div>
+    </div>
+  </section>
 
-<section class="section reveal" id="contacts">
-  <h2 class="gradient-text">Контакты</h2>
-  <p>Хочешь связаться? Открой <a class="link" href="contacts.html">страницу контактов</a> — там форма и соцсети.</p>
-</section>
+  <!-- СЛУЧАЙНЫЙ ФАКТ -->
+  <section class="section reveal">
+    <h2>Случайный <span class="gradient-text">факт</span> 🎲</h2>
+    <div class="card fact-card">
+      <div class="card-inner">
+        <p id="fact-text">Нажми кнопку — узнаешь что-то обо мне!</p>
+        <button class="btn" id="fact-btn">Ещё факт</button>
+      </div>
+    </div>
+  </section>
 
-<button class="to-top" id="to-top">↑</button>
+  <!-- О НАС -->
+  <section class="section reveal" id="about">
+    <h2>О нас</h2>
+    <p class="about-text">
+      Привет! Это мой первый сайт. Я учусь делать страницы
+      на HTML, CSS и JavaScript.<br>
+      Здесь я собираю всё интересное, что нахожу.
+    </p>
+  </section>
 
-<footer class="footer">© 2026 Мой первый сайт</footer>
-<script src="script.js"></script>
+  <!-- КОНТАКТЫ -->
+  <section class="section reveal">
+    <h2>Контакты</h2>
+    <p class="about-text">Хочешь связаться? Открой страницу контактов — там форма и соцсети.</p>
+    <a class="btn" href="contacts.html">Открыть контакты</a>
+  </section>
+
+  <button id="to-top" aria-label="Наверх">↑</button>
+
+  <!-- FOOTER -->
+  <footer class="footer">© 2026 Мой первый сайт</footer>
 </body>
 </html>
